@@ -1,0 +1,14 @@
+{
+    "host": "https://api.europe-west2.gcp.tinybird.co",
+    "id": "52002e00-e2b2-480d-b607-738a4c85f558",
+    "name": "Linkify_clone",
+    "scope": "user",
+    "token": "p.eyJ1IjogIjUyMDAyZTAwLWUyYjItNDgwZC1iNjA3LTczOGE0Yzg1ZjU1OCIsICJpZCI6ICJlMjUyZjA4MS0yN2NjLTQ0ODgtYjE1Zi1hM2U3YzNlYjJhNTciLCAiaG9zdCI6ICJnY3AtZXVyb3BlLXdlc3QyIn0.b4iIFRRyJjMPW3SPAvd0Hb_8nDTonrHLvNRKegxKD58",
+    "tokens": {
+        "https://api.europe-west2.gcp.tinybird.co": "p.eyJ1IjogIjUyMDAyZTAwLWUyYjItNDgwZC1iNjA3LTczOGE0Yzg1ZjU1OCIsICJpZCI6ICJlMjUyZjA4MS0yN2NjLTQ0ODgtYjE1Zi1hM2U3YzNlYjJhNTciLCAiaG9zdCI6ICJnY3AtZXVyb3BlLXdlc3QyIn0.b4iIFRRyJjMPW3SPAvd0Hb_8nDTonrHLvNRKegxKD58"
+    },
+    "user_email": "chakatushriya@gmail.com",
+    "user_id": "01d17b6d-6975-4390-99ea-b1de5b283c39",
+    "user_token": "p.eyJ1IjogIjAxZDE3YjZkLTY5NzUtNDM5MC05OWVhLWIxZGU1YjI4M2MzOSIsICJpZCI6ICI3OGYzNzY1MC0zNTUyLTQwODEtOWQwYi00MzFkNDQzN2UwNmEiLCAiaG9zdCI6ICJnY3AtZXVyb3BlLXdlc3QyIn0.HKkEC6lUDFbQ4GRbVTHsqZ-VWLnOxpdVsuJu7TOW_Ho",
+    "version": "0.0.1.dev285"
+}
